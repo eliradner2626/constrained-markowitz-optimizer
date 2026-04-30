@@ -1,4 +1,4 @@
-# markowitz-at-70
+# constrained-markowitz-optimizer
 
 A small research repo for Markowitz-style portfolio construction with CVXPY.
 
